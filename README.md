@@ -1,6 +1,6 @@
-# E-MNIST ECBA baseline experiments
 
-[简体中文](README.zh-CN.md)
+
+
 
 This public edition contains six runnable methods: FedAvg, Benign Update
 Aggregation (BUA), FLTrust, FLAME, RFA, and DeepSight.
